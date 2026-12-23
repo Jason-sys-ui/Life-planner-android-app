@@ -118,9 +118,6 @@ Daymark follows a local-first approach.
 
 **Setup**
 
-```bash
-git clone https://github.com/YOUR-USERNAME/Daymark.git
-```
 
 1. Open the project in Android Studio.
 2. Allow Gradle to sync.
